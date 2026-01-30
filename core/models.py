@@ -17,6 +17,24 @@ users = """
         ) \
         """
 
+courses = """
+    CREATE TABLE courses (
+        id SERIAL PRIMARY KEY,
+        name TEXT NOT NULL,
+        description TEXT NOT NULL
+    );
+"""
+
+branches = """
+    CREATE TABLE branches (
+        id SERIAL PRIMARY KEY,
+        name TEXT NOT NULL,
+        phone TEXT NOT NULL
+);
+"""
+
 def create_tables():
     execute_query(users)
+    execute_query(courses)
+    execute_query(branches)
     print("Tables created successfully")
